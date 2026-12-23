@@ -1,0 +1,16 @@
+{
+  "name": "dimwittery",
+  "description": "Small skills for coding agents, from DimwitLabs.",
+  "owner": {
+    "name": "DimwitLabs",
+    "url": "https://github.com/DimwitLabs"
+  },
+  "plugins": [
+    {
+      "name": "dimwittery",
+      "displayName": "Dimwittery",
+      "description": "Small skills for coding agents: grug-grug, no-comments and ai-declare.",
+      "source": "./plugin"
+    }
+  ]
+}
