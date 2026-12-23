@@ -1,0 +1,37 @@
+name: Sync skills
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy each skill's latest files in
+        run: |
+          ./sync.sh
+          git add plugin/skills
+          if git diff --cached --quiet; then
+            echo "Already in sync."
+            exit 0
+          fi
+          # a skill changed: raise the patch version so installs pick it up
+          manifest=plugin/.claude-plugin/plugin.json
+          patch=$(sed -n 's/.*"version": "1\.0\.\([0-9]*\)".*/\1/p' "$manifest")
+          sed -i "s/\"version\": \"1\.0\.$patch\"/\"version\": \"1.0.$((patch + 1))\"/" "$manifest"
+          git add "$manifest"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync skills"
+          git push
