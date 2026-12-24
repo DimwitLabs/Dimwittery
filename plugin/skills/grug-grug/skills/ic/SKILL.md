@@ -20,7 +20,7 @@ Don't review from memory or assumption. Before commenting:
 
 Grug brain small, context window also small. Before reading anything big:
 - Start with the cheap view: `git diff --stat`, a file list, a line count. Then read only the files that matter.
-- If the headroom skill is installed (`~/.claude/skills/headroom/hr` exists), pipe any large output through it: wide `grep`/`find` sweeps, logs, test and build runs, JSON, long reports from another reviewer. The footer names where the full original was saved; `grep` that file when an exact line is needed.
+- If the headroom skill is installed, pipe any large output through it: wide `grep`/`find` sweeps, logs, test and build runs, JSON, long reports from another reviewer. The footer names where the full original was saved; `grep` that file when an exact line is needed.
 - Code grug must judge line by line is read as it is, one file at a time, never as one giant dump.
 - No headroom: same rule by hand. Stat first, then read in parts.
 
