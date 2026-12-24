@@ -1,7 +1,7 @@
 {
   "name": "dimwittery",
   "displayName": "Dimwittery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Small skills for coding agents: grug-grug reviews code for needless complexity, no-comments strips comments that only repeat the code, and ai-declare declares how much AI went into a repo.",
   "author": {
     "name": "DimwitLabs",

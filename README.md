@@ -26,7 +26,7 @@ One install brings every skill:
 
 | Skill | What it does | Run it |
 |---|---|---|
-| [grug-grug](https://github.com/DimwitLabs/grug-grug) | Reviews code for needless complexity | `/dimwittery:grug-grug` |
+| [grug-grug](https://github.com/DimwitLabs/grug-grug) | Reviews code for needless complexity | `/dimwittery:grug-grug`, or a mode directly: `/dimwittery:grug-grug-ic`, `/dimwittery:grug-grug-lead` |
 | [no-comments](https://github.com/DimwitLabs/no-comments) | Strips comments that only repeat the code | `/dimwittery:no-comments` |
 | [ai-declare](https://github.com/DimwitLabs/ai-declare) | Declares how much AI went into a repo | `/dimwittery:ai-declare` |
 
