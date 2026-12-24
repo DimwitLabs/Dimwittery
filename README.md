@@ -1,4 +1,4 @@
-<img src="plugin/icon.png" width="96" alt="">
+<img src="plugin/.claude-plugin/icon.png" width="96" alt="">
 
 # Dimwittery
 
