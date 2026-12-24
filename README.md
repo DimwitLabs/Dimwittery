@@ -30,6 +30,13 @@ One install brings every skill:
 | [no-comments](https://github.com/DimwitLabs/no-comments) | Strips comments that only repeat the code | `/dimwittery:no-comments` |
 | [ai-declare](https://github.com/DimwitLabs/ai-declare) | Declares how much AI went into a repo | `/dimwittery:ai-declare` |
 
+## What leaves your machine
+
+- **grug-grug and no-comments:** Nothing. They only read and edit files in your project.
+- **ai-declare:** It talks to the [AI-DECLARATION.md API](https://ai-declaration.md/api/), which Dimwit runs. It fetches the spec's versions, levels and processes, then sends the `AI-DECLARATION.md` file it just wrote to be validated. The API checks the text and returns the result without storing it.
+
+No skill reads or collects personal data.
+
 ## How it is put together
 
 Each skill is written, and versioned, in its own repository. The plugin lives in [`plugin/`](plugin), and `sync.sh` copies each skill's files into `plugin/skills`. An action runs it every day and raises the plugin's version when a skill has changed.
