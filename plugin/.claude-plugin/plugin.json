@@ -9,6 +9,10 @@
   },
   "homepage": "https://dimwit.me/dimwittery",
   "repository": "https://github.com/DimwitLabs/Dimwittery",
+  "documentationUrl": "https://github.com/DimwitLabs/Dimwittery#readme",
+  "supportUrl": "https://dimwit.me/contact",
+  "privacyPolicyUrl": "https://dimwit.me/privacy",
+  "termsOfServiceUrl": "https://dimwit.me/terms",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png"
 }
